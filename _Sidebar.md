@@ -4,7 +4,7 @@
 * [Job Stories](https://github.com/KyaraFrankena/project_tech/wiki/Story)
 * [Requirements](https://github.com/KyaraFrankena/project_tech/wiki/Requirements)
 * [Design and Styling](https://github.com/KyaraFrankena/project_tech/wiki/Design)
-* Interface
+* [Interface](https://github.com/KyaraFrankena/project_tech/wiki/Interface)
 
 # Configuration
 * Version Control

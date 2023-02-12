@@ -3,7 +3,7 @@
 * [Target Audience](https://github.com/KyaraFrankena/project_tech/wiki/Audience)
 * [Job Stories](https://github.com/KyaraFrankena/project_tech/wiki/Story)
 * [Requirements](https://github.com/KyaraFrankena/project_tech/wiki/Requirements)
-* Design and Styling
+* [Design and Styling](https://github.com/KyaraFrankena/project_tech/wiki/Design)
 * Interface
 
 # Configuration

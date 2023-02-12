@@ -1,6 +1,6 @@
 # Concept
 * [Ideas and Concept](https://github.com/KyaraFrankena/project_tech/wiki/Concept) 
-* Target Audience
+* [Target Audience](https://github.com/KyaraFrankena/project_tech/wiki/Audience)
 * Job Stories
 * Requirements
 * Design and Styling

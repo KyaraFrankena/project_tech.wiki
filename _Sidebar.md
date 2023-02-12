@@ -1,5 +1,5 @@
 # Concept
-* Ideas and Concept
+* Ideas and Concept https://github.com/KyaraFrankena/project_tech/wiki/Concept
 * Target Audience
 * Job Stories
 * Requirements

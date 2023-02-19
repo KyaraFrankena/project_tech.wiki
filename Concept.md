@@ -10,6 +10,23 @@ Het concept dat ik wil gaan realiseren is het maken van een app voor mensen die 
 De werking van de app bestaat uit twee kanten. Het in bezit zijn van diverse interieur voorbeelden die gemaakt zijn door en voor mensen binnen de app - server side. De bezoekers die opzoek zijn naar inspiratie die voorbeelden kunnen bekijken en hier eventueel iets mee kunnen ondernemen, denk aan liken en toepassen binnen hun eigen huis/ruimtes - client side. 
 
 
+## Strategie.
+is really simple and easy to use?
+is really powerful and gives you access to all options and settings?
+makes it easy for team members to keep up to date with code changes?
+gives a clear overview of progress: what's done and what's next?
+anything else you can think of?
+
+
+
+
+
+
+
+
+
+
+
 
 
 Write about your ideas and concepts you have come up with for the matching application.

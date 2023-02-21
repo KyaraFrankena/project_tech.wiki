@@ -8,7 +8,7 @@
 
 # Configuration
 * Version Control
-* [Local](https://github.com/KyaraFrankena/project_tech/wiki/Local)
+* [Local Dev Environment](https://github.com/KyaraFrankena/project_tech/wiki/Local)
 * Linters and Standards
 * Deployment
 

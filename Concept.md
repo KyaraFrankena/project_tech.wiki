@@ -4,7 +4,7 @@ Het concept dat ik wil gaan realiseren is het maken van een app voor mensen die 
 
 **Look for inspiration, what components do you see in the wild and will fit your matching application?**
 
-<img src="https://user-images.githubusercontent.com/112865106/219512673-0681b294-c00b-4466-8286-b914759f0fc3.jpg" width="500" height="400">
+<img src="https://user-images.githubusercontent.com/112865106/219512673-0681b294-c00b-4466-8286-b914759f0fc3.jpg" width="500" height="350">
 
 
 

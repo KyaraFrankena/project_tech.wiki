@@ -42,7 +42,7 @@ De applicatie (MaeveInterior) zal zo gebouwd worden dan het **duidelijk** en **g
 Daarnaast heb ik onderzoek gedaan naar soort gelijke websites/bedrijven die gebruikers nu al inspiratie bieden. Onderstaand een lijstje hiervan. Je ziet ondanks hetzelfde doel, hier en daar wat verschillen. Als je kijkt naar interieurinspiratie.nl en makeover.nl bieden zij naast inspiratie ook artikelen die dit ondersteunen, terwijl je op Pinterest en Westwing dit 'alleen' krijgt door middel van inspirende afbeeldingen die je vervolgens zullen doorsturen.  
 
 * https://www.interieurinspiratie.nl
-* https://nl.pinterest.com/interieurinspiratie_nl/interieur-inspiratie-en-woonideeen/ - Pinterest gebruikers die andere inspireren.
+* https://nl.pinterest.com/interieurinspiratie_nl/interieur-inspiratie-en-woonideeen/ - Inspiratie vanuit gebruikers.
 * https://makeover.nl
 * https://www.westwing.nl/looks/ - Westwing (applicatie)
 

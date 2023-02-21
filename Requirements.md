@@ -21,6 +21,7 @@
 -----
 
 ****Uiteindelijke strategie****
+
 Zoals ik hierboven al beschreef zal ik mij bij het uitwerken van mijn commit-bericht houden aan de vuistregels die hiervoor gelden en zodra ik die heb geschreven ook toevoegen.
 
 

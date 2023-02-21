@@ -3,7 +3,8 @@
 Het concept dat ik wil gaan realiseren is het maken van een app voor mensen die geïnspireerd willen worden van interieur voorbeelden. Het vinden van de indeling voor jouw nieuwe ruimte door het design van iemand anders. Door het interieur van iemand te kunnen 'liken' kan je zo jouw beste inspiratie voorbeelden met 1 klik terug vinden en wellicht wel toepassen. 
 
 **Look for inspiration, what components do you see in the wild and will fit your matching application?**
-![MOODBOARD-FRONT](https://user-images.githubusercontent.com/112865106/219512673-0681b294-c00b-4466-8286-b914759f0fc3.jpg)
+![MOODBOARD-FRONT](https://user-images.githubusercontent.com/112865106/219512673-0681b294-c00b-4466-8286-b914759f0fc3.jpg) =250x250)
+
 
 
 **What will be done server-inside, what wil; be done client-side?**

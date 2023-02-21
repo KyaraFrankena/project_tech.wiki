@@ -6,7 +6,7 @@ Een ruimte in je huis opnieuw willen indelen maar de inspiratie hiervoor nog ste
 De **doelgroep** die ik binnen mijn concept wil bereiken zijn zowel mannen als vrouwen die op zoek zijn naar inspiratie binnen het eventueel creëren van een nieuw interieur. De leeftijd hiervan kan variëren tussen de **18 jaar (studenten die net op zichzelf gaan wonen) tot volwassen tot een jaar of 60**. Zij hoeven zich niet direct zorgen te maken om een bepaald budget of iets om dit te kunnen realiseren, het gaat echt om inspiratie opdoen, niet direct om het ook realiseren hiervan. Er zijn natuurlijk ook altijd goedkopere opties, of aanpassingen om jouw droom interieur waar te kunnen maken. 
 
 
-👀 **Opzoek naar inspiratie, wat is er al te vinden? Afgebeeld in een moodboard en styleguide.**
+👀 **Opzoek naar inspiratie, wat is er al te vinden? (Moodboard en styleguide).**
 ----
 Aangezien mijn applicatie werkt met een doelgroep die voor zowel mannen als vrouwen moet kunnen werken zal ik met mijn vormgeving hier ook rekening mee moeten houden. Kleuren, typografie etc die passend is voor veel mensen. Zoals ook zichtbaar is in mijn moodboard en styleguide onderstaand zie je veel 'neutrale tinten', een font dat niet te vrouwelijk of mannelijk is en afbeeldingen die relevant genoeg zijn. 
 

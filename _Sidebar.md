@@ -7,7 +7,7 @@
 * [Interface](https://github.com/KyaraFrankena/project_tech/wiki/Interface)
 
 # Configuration
-* Version Control
+* [Version Controle](https://github.com/KyaraFrankena/project_tech/wiki/Git)
 * [Local Dev Environment](https://github.com/KyaraFrankena/project_tech/wiki/Local)
 * [Linters and Standards](https://github.com/KyaraFrankena/project_tech/wiki/Linters)
 * Deployment

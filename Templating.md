@@ -9,8 +9,8 @@ Op het moment van weergeven van de gegevens word de gemaakte data via de **Handl
 
 
 Daarnaast vind ik het schrijven van **Handlebars** code persoonlijk ook veel overzichtelijker. Hieronder kan je een duidelijk overzicht zien van beide naast elkaar.  
-<img width="579" alt="Schermafbeelding 2023-02-22 om 15 07 58" src="https://user-images.githubusercontent.com/112865106/220644798-fbdfd0b3-d9ce-441e-b00d-2d8f62721286.png">
-<img width="579" alt="Schermafbeelding 2023-02-22 om 15 08 48" src="https://user-images.githubusercontent.com/112865106/220645105-cf6f2bec-ca7b-4d4e-9a7b-d592135e5aee.png">
+<img width="479" alt="Schermafbeelding 2023-02-22 om 15 07 58" src="https://user-images.githubusercontent.com/112865106/220644798-fbdfd0b3-d9ce-441e-b00d-2d8f62721286.png">
+<img width="479" alt="Schermafbeelding 2023-02-22 om 15 08 48" src="https://user-images.githubusercontent.com/112865106/220645105-cf6f2bec-ca7b-4d4e-9a7b-d592135e5aee.png">
 
 Zoals je bovenstaand kan zien (links **Handlebars** en rechts **EJS**) is er wel degelijk een verschil in het schrijven van beide. 
 Bij EJS zie je veel meer gebruik van losse tekens die ik mijn ogen meer zorgen voor verwarring. Zodra je kijkt naar de afbeelding van de Handlebars zie je voornamelijk gebruik van de krul haakjes {{ ... }} waartussen de nodige content wordt geplaatst. 
@@ -27,4 +27,4 @@ Naast bovenstaande voordelen heb ik nog een aantal sterkte punten van de Handleb
 
 > https://www.slant.co/versus/181/184/~handlebars-js_vs_ejs
 
-> https://gargaryan82000.medium.com/what-is-template-engine-difference-between-handlebars-and-ejs-templating-in-node-js-cb9cdd7cacb7#:~:text=Advantages%20Of%20Using%20Handlebars,With%20Collaboration%20Of%20Express%20JS.
+> https://gargaryan82000.medium.com/what-is-template-engine-difference-between-handlebars-and-ejs-templating-in-node-js-cb9cdd7cacb7#:~:text=Advantages%20Of%20Using%20Handlebars,With%20Collaboration%20Of%20Express%20JS

@@ -27,7 +27,7 @@ Met mijn **uiteindelijke strategie** zal ik mij bij het uitwerken van het commit
 
 
 
-
+---
 Write about how you version control your application.
 
 Do you use different branches for different features?

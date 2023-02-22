@@ -53,6 +53,8 @@ De volgende API's zouden eventueel van toepassing kunnen zijn:
 * Local font acces
 * Vibration (bij het liken van interieur inspiratie)
 
+---
+
 
 
 >  👩🏼‍💻 https://www.telerik.com/blogs/angular-basics-10-helpful-native-web-apis-every-new-javascript-developer-should-know

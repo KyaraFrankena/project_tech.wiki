@@ -36,7 +36,7 @@ Wat ik dan eventueel zou kunnen doen op de client-side is het volgende:
 👩🏼‍💻 **Strategie**
 ----
 
-De applicatie (MaeveInterior) zal zo gebouwd worden dan het **duidelijk** en **gemakkelijk** is in gebruik. Omdat het **toegankelijk** moet zijn voor een grote doelgroep (18-60 jaar man en vrouw), zal ik hier ook rekening mee moeten houden dan niet iedereen dezelfde kennis heeft over het gebruik van een applicatie. Het moet in een opslag, wellicht met wat tekstuele ondersteuning, duidelijk zijn hoe het gebruikt kan worden, welke opties er zijn en hoe het kan ondersteuning kan bieden bij de vraag van de gebruiker. 
+De applicatie (MaeveInterior) zal zo gebouwd worden dan het **duidelijk** en **gemakkelijk** is in gebruik. Omdat het **toegankelijk** moet zijn voor een grote doelgroep (22-35 jaar man en vrouw), zal ik hier ook rekening mee moeten houden dan niet iedereen dezelfde kennis heeft over het gebruik van een applicatie. Het moet in een opslag, wellicht met wat tekstuele ondersteuning, duidelijk zijn hoe het gebruikt kan worden, welke opties er zijn en hoe het kan ondersteuning kan bieden bij de vraag van de gebruiker. 
 
 
 Daarnaast heb ik onderzoek gedaan naar soort gelijke websites/bedrijven die gebruikers nu al inspiratie bieden. Onderstaand een lijstje hiervan. Je ziet ondanks hetzelfde doel, hier en daar wat verschillen. Als je kijkt naar interieurinspiratie.nl en makeover.nl bieden zij naast inspiratie ook artikelen die dit ondersteunen, terwijl je op Pinterest en Westwing dit 'alleen' krijgt door middel van inspirende afbeeldingen die je vervolgens zullen doorsturen.  

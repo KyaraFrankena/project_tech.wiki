@@ -12,7 +12,7 @@ Daarnaast vind ik het schrijven van **Handlebars** code persoonlijk ook veel ove
 <img width="479" alt="Schermafbeelding 2023-02-22 om 15 07 58" src="https://user-images.githubusercontent.com/112865106/220644798-fbdfd0b3-d9ce-441e-b00d-2d8f62721286.png">
 <img width="479" alt="Schermafbeelding 2023-02-22 om 15 08 48" src="https://user-images.githubusercontent.com/112865106/220645105-cf6f2bec-ca7b-4d4e-9a7b-d592135e5aee.png">
 
-Zoals je bovenstaand kan zien (links **Handlebars** en rechts **EJS**) is er wel degelijk een verschil in het schrijven van beide. 
+Zoals je bovenstaand kan zien (boven **Handlebars** en onder **EJS**) is er wel degelijk een verschil in het schrijven van beide. 
 Bij EJS zie je veel meer gebruik van losse tekens die ik mijn ogen meer zorgen voor verwarring. Zodra je kijkt naar de afbeelding van de Handlebars zie je voornamelijk gebruik van de krul haakjes {{ ... }} waartussen de nodige content wordt geplaatst. 
 
 

@@ -45,7 +45,13 @@ De **7 meest populaire Third Party API's** zijn:
 
 ---
 
-Binnen mijn eigen concept en bijpassende feature zal ik ook gebruik gaan maken van API's. 
+Binnen mijn eigen concept en daarbij horende feature zal ik ook gebruik gaan maken van API's. 
+
+De volgende API's zouden eventueel van toepassing kunnen zijn:
+* De resize observer (mocht ik mijn applicatie responsive willen maken)
+* Dom API
+* Local font acces
+* Vibration (bij het liken van interieur inspiratie)
 
 
 
@@ -58,4 +64,6 @@ Binnen mijn eigen concept en bijpassende feature zal ik ook gebruik gaan maken v
 > https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Third_party_APIs
 
 > https://procoders.tech/blog/how-to-integrate-third-party-api/
+
+> https://developer.mozilla.org/en-US/docs/Web/API
 

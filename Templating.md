@@ -28,3 +28,5 @@ Naast bovenstaande voordelen heb ik nog een aantal sterkte punten van de Handleb
 > https://www.slant.co/versus/181/184/~handlebars-js_vs_ejs
 
 > https://gargaryan82000.medium.com/what-is-template-engine-difference-between-handlebars-and-ejs-templating-in-node-js-cb9cdd7cacb7#:~:text=Advantages%20Of%20Using%20Handlebars,With%20Collaboration%20Of%20Express%20JS
+
+> https://ambrero.nl/kennis/handlebars

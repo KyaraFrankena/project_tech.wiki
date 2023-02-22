@@ -1,8 +1,10 @@
-# API
-Write about what client or third party you researched and why you used specific API's for your feature.
+🔎 ****API's research****
+----
 
-What web API's did you find that could be implemented in your project?
-What third party API's did you find that could be implemented in your project? Why did you choose your specific API? Based on documentation? Based on ease of use?
-Did the API hav exactly the data you were looking for or did you need to combine multiple API calls?
-How does the web API work?
-If you are using a third-party API how does it work? Do you need extensive authentication to interact with it?
+Voordat ik mijn research over API's zal toelichten is het wellicht eerst handig om te vertellen wat het eigenlijk inhoudt. Een API, Application Programmering Interface, wordt gebruikt om door middel van een geformaliseerde manier gegevens uit te wisselen binnen diverse apps. Je kan het ook wel zien als een soort brenger van de boodschap tussen twee partijen. 
+
+
+
+>  👩🏼‍💻 https://www.telerik.com/blogs/angular-basics-10-helpful-native-web-apis-every-new-javascript-developer-should-know
+>     https://www.salesforce.com/nl/blog/2019/10/wat-is-een-api.html
+

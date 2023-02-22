@@ -20,5 +20,5 @@ De **Job story's** die ik heb gecreëerd op basis van de verzamelde informatie z
 
 De Job Story waar ik uiteindelijk mee verder wil werken is:  
 
-Write ~5 (or more) Job Stories (to generate ideas) and pick one to continue working on. Also explain what features you looked at from other matching applications. Clearly explain why you decided to pick one Job Story to continue working on as a feature.
+
 

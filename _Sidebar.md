@@ -19,7 +19,7 @@
 
 # Client-side
 * Progressive Enhancement
-* API's research
+* [API's research](https://github.com/KyaraFrankena/project_tech/wiki/Api)
 * Client-side Component
 
 # Meta

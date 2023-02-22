@@ -17,7 +17,7 @@ Je kan binnen een API ook te maken hebben met **Native API's**. Dit houdt in dat
 * Om de applicatie te kunnen publiceren moet hij eerst worden goedgekeurd door Apple of Google
 * De gebruiker moet de applicatie updaten om veranderingen waar te nemen. 
 
-
+---
 Een **Web API**, is de mobiele versie van een interactieve website. Ze zijn dus direct beschikbaar op je browser en hoe je als gebruiker niet nog eerst te downloaden op je mobiel.
 
 **Voordelen** hiervan kunnen zijn: 
@@ -30,6 +30,8 @@ Eventuele **nadelen** kunnen zijn:
 * Altijd internetverbinding nodig en hierbij zal de snelheid van werking worden aangepast
 * Kan geen push notificaties sturen
 
+---
+
 Binnen de API wereld heb je ook nog te maken met: **Third Party API's**. Je kan het zien als een programma dat functionaliteiten van diverse applicaties met elkaar verbind. Bijvoorbeeld een applicatie die een dienst bied maar ook een kaartfunctionaliteit (map) nodig heeft, om de werking goed te laten verlopen. Door samen te werken met andere partijen, besparen zij tijd en kunnen toch de diensten bieden die zij willen. 
 
 De **7 meest populaire Third Party API's** zijn: 
@@ -40,6 +42,8 @@ De **7 meest populaire Third Party API's** zijn:
 1. Stripe and Paypal
 1. Skyscanner
 1. Screentime
+
+---
 
 Binnen mijn eigen concept en bijpassende feature zal ik ook gebruik gaan maken van API's. 
 

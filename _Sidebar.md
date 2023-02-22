@@ -13,7 +13,7 @@
 * [Deployment](https://github.com/KyaraFrankena/project_tech/wiki/Deployment)
 
 # Server-side
-* Templating engine
+* [Templating engine](https://github.com/KyaraFrankena/project_tech/wiki/Templating)
 * Application structure
 * Database structure
 

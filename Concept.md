@@ -10,7 +10,6 @@ De **doelgroep** die ik binnen mijn concept wil bereiken zijn zowel mannen als v
 ----
 Aangezien mijn applicatie werkt met een doelgroep die voor zowel mannen als vrouwen moet kunnen werken zal ik met mijn vormgeving hier ook rekening mee moeten houden. Kleuren, typografie etc die passend is voor veel mensen. Zoals ook zichtbaar is in mijn moodboard en styleguide onderstaand zie je veel 'neutrale tinten', een font dat niet te vrouwelijk of mannelijk is en afbeeldingen die relevant genoeg zijn. 
 
-<img src="https://user-images.githubusercontent.com/112865106/219512673-0681b294-c00b-4466-8286-b914759f0fc3.jpg" width="350" height="250">
 
 > Tekst toevoegen die relevant is eventueel als ondersteuning voor moodboard en styleguide. 
 

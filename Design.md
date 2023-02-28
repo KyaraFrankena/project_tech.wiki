@@ -1,7 +1,6 @@
 # Design
 Think about the look and feel of your application. Create a moodboard, a brand tile, pick colors, pick typography etc. Look for inspiration online on pinterest or design websites.
 
-Methods that can be used for research:
+<img src="https://user-images.githubusercontent.com/112865106/221912230-98747032-1414-44bc-935a-03bbb8ccb8e3.jpg" width="50%" height="50%">
 
-https://cmdmethods.nl/cards/stepping-stones/mood-board
-http://styletil.es/
+

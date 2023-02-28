@@ -8,10 +8,8 @@ De **doelgroep** die ik binnen mijn concept wil bereiken zijn zowel mannen als v
 
 👀 **Opzoek naar inspiratie, wat is er al te vinden? (Moodboard en styleguide).**
 ----
-Aangezien mijn applicatie werkt met een doelgroep die voor zowel mannen als vrouwen moet kunnen werken zal ik met mijn vormgeving hier ook rekening mee moeten houden. Kleuren, typografie etc die passend is voor veel mensen. Zoals ook zichtbaar is in mijn moodboard en styleguide onderstaand zie je veel 'neutrale tinten', een font dat niet te vrouwelijk of mannelijk is en afbeeldingen die relevant genoeg zijn. 
+Aangezien mijn applicatie werkt met een doelgroep die voor zowel mannen als vrouwen moet kunnen werken zal ik hier met mijn vormgeving ook rekening mee moeten houden. Kleuren, typografie etc die passend is voor veel mensen. In het kopje 'Design and styling' binnen mijn sidebar zal ik hier verder op ingaan door middel van een moodboard en styleguide te tonen en onderbouwen.
 
-
-> Tekst toevoegen die relevant is eventueel als ondersteuning voor moodboard en styleguide. 
 
 
 📚 **Wat zal er gedaan worden door de server-inside, en wat door de client-side?**

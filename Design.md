@@ -19,7 +19,7 @@ Zoals hieronder zichtbaar (rechts) wordt hier al het een en ander duidelijk wat 
 
 > Links het moodboard en rechts de styleguide afgebeeld.
 
-> 👩🏼‍💻 Voor het vullen van mijn moodboard en styleguide heb ik gebruik gemaakt van Pinterest, Unsplash en Freepik. 
+> 👩🏼‍💻 Voor het vullen van mijn moodboard en styleguide heb ik gebruik gemaakt van **Pinterest, Unsplash en Freepik**. 
 
 
 

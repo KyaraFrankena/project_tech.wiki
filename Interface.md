@@ -11,13 +11,22 @@ Vervolgens opent zich een overzichtpagina met alle interieur inspiratie die zich
 Dat brengt mij direct bij het volgende scherm. Hier wordt bijvoorbeeld meer informatie geboden over 'Cozy Cottage', met een eventuele button om de producten los te kunnen zien en of aanschaffen. 
 Als laatste dan, niet geheel onbelangrijk, het overzicht met de interieur inspiratie die je al eerder een 'like' hebt gegeven. Door op het hartje in de menubalk te klikken die op elke scherm onderaan aanwezig is, kan je snel schakelen naar jou 'like' pagina. 
 
-<img src="https://user-images.githubusercontent.com/112865106/222956005-f95543f5-713e-4602-a4b1-919e04d8cf73.png" width="18%" height="18%">
-<img src="https://user-images.githubusercontent.com/112865106/222956026-bb62d4fa-11a1-47d3-97bb-0ee7cfafd1ab.png" width="18%" height="18%">
-<img src="https://user-images.githubusercontent.com/112865106/222956049-af087102-2b82-4a1e-b4c2-e58677d14083.png" width="18%" height="18%">
-<img src="https://user-images.githubusercontent.com/112865106/222956090-8920ff0e-084a-490c-9f1f-04f315260e7b.png" width="18%" height="18%">
-<img src="https://user-images.githubusercontent.com/112865106/222956110-edc0ead5-4dd9-40ca-bebd-67f10af5b1c5.png" width="18%" height="18%">
+Ook zie je op de nodige pagina's een 'terug' knop zichtbaar om je terug te brengen naar het overzicht. Zo is schakelen binnen de applicatie in principe geen probleem. 
+
+<img src="https://user-images.githubusercontent.com/112865106/222957183-aeb585d5-d90b-4cc1-86ac-51c11c039237.png" width="18%" height="18%">
+<img src="https://user-images.githubusercontent.com/112865106/222957500-a41908ff-5474-4ed9-9194-732122760ec9.png" width="18%" height="18%">
+<img src="https://user-images.githubusercontent.com/112865106/222957521-701647ad-5b2d-47f7-8b59-3d2b2d8769cc.png" width="18%" height="18%">
+<img src="https://user-images.githubusercontent.com/112865106/222957538-b99f2f7b-8ff9-44a8-8cc1-c57665f666ec.png" width="18%" height="18%">
+<img src="https://user-images.githubusercontent.com/112865106/222957554-554fce51-585d-486b-a78b-9ba191c4d5f4.png" width="18%" height="18%">
 
 > Interface Lo-Fi/Hi-Fi design MaeveInterior.
+
+
+
+
+
+
+
 
 
 

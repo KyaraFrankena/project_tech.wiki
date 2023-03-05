@@ -3,10 +3,10 @@
 
 
 
-<img src="https://user-images.githubusercontent.com/112865106/222955566-ef30de54-b3b4-4e06-bf63-94fac166316b.png" width="15%" height="15%">
-<img src="https://user-images.githubusercontent.com/112865106/222955641-ea197518-cbc2-4962-af96-b0cbda50ba88.png" width="15%" height="15%">
-<img src="https://user-images.githubusercontent.com/112865106/222955673-91985810-d027-4f47-ba4e-cca03e649f50.png" width="15%" height="15%">
-<img src="https://user-images.githubusercontent.com/112865106/222955691-c1e6afcb-f903-4ef7-9627-16d38c7620e5.png" width="15%" height="15%">
+<img src="https://user-images.githubusercontent.com/112865106/222955566-ef30de54-b3b4-4e06-bf63-94fac166316b.png" width="20%" height="20%">
+<img src="https://user-images.githubusercontent.com/112865106/222955641-ea197518-cbc2-4962-af96-b0cbda50ba88.png" width="20%" height="20%">
+<img src="https://user-images.githubusercontent.com/112865106/222955673-91985810-d027-4f47-ba4e-cca03e649f50.png" width="20%" height="20%">
+<img src="https://user-images.githubusercontent.com/112865106/222955691-c1e6afcb-f903-4ef7-9627-16d38c7620e5.png" width="20%" height="20%">
 
 
 

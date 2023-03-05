@@ -1,4 +1,15 @@
+🎨 ****Interface****
+----
 
+Voor mijn concept, het bieden van interieur inspiratie, heb ik ook een interface gemaakt om een beeld te creëren van welke kant ik op wil gaan qua design. Onderstaand is hiervan een voorproefje. Omdat ik met mijn concept te maken heb met een doelgroep die bestaat uit zowel mannen als vrouwen wil ik mijn design toegankelijk maken voor beide. Daarnaast is het een redelijk volwassen doelgroep dus is teveel poespas ook niet relevant, ze zijn op zoek naar iets en willen dat doel dan ook graag binnen enige tijd bereiken. 
+
+
+Onderstaand zijn dus 5 afbeeldingen zichtbaar en ik zal u even stap voor stap erdoorheen leiden om zo een duidelijker beeld te geven wat er allemaal mogelijk is ook elke pagina. 
+
+De eerste lijkt me erg vanzelfsprekend, de openingspagina die je de mogelijkheid geeft om binnen de app te 'treden' door middel van het klikken op de button aan de onderkant van het scherm. 
+Vervolgens opent zich een overzichtpagina met alle interieur inspiratie die zich binnen de applicatie bevind. Dit kan bestaan uit een hoop diverse stylen en ruimtes binnen een huis. Hier kan je doorheen gaan, liken of zelfs op één klikken om meer informatie te verkrijgen. 
+Dat brengt mij direct bij het volgende scherm. Hier wordt bijvoorbeeld meer informatie geboden over 'Cozy Cottage', met een eventuele button om de producten los te kunnen zien en of aanschaffen. 
+Als laatste dan, niet geheel onbelangrijk, het overzicht met de interieur inspiratie die je al eerder een 'like' hebt gegeven. Door op het hartje in de menubalk te klikken die op elke scherm onderaan aanwezig is, kan je snel schakelen naar jou 'like' pagina. 
 
 
 
@@ -13,15 +24,6 @@
 
 
 
-
-
-
-
-
-
-
-# Interface
-Create a wireframe (lo-fi/high-fi) to sketch out how your interface should look. If you want you can also apply design and styling and create a full blown visual interface but you don't want to spend too much time creating visual designs.
 
 You'll probably want to turn your screens into a wireflow to get a feel for the flow of the application and how a user navigates your features and parts of your application.
 

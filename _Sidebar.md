@@ -14,7 +14,7 @@
 
 # Server-side
 * [Templating engine](https://github.com/KyaraFrankena/project_tech/wiki/Templating)
-* Application structure
+* [Application Structure](https://github.com/KyaraFrankena/project_tech/wiki/Structure)
 * Database structure
 
 # Client-side

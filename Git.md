@@ -13,7 +13,7 @@ Bij het werken aan mijn code binnen Visual Studio Code is het zo nu en dan ook t
 * Gebruik de gebiedende wijs in de onderwerpregel. 
 * Gebruik het lichaam van je commit-bericht om uit te leggen wat en waarom vs. hoe?
 
-Hierboven staan dus de regels waar een commit bericht minimaal aan moet voldoen, daarbij komt natuurlijk ook de vraag: **Wanneer doe ik dit? **
+Hierboven staan dus de regels waar een commit bericht minimaal aan moet voldoen, daarbij komt natuurlijk ook de vraag: **Wanneer doe ik dit?**
 Om ervoor te zorgen dat ik mijn werk altijd twee maal op kan slaan, zowel in VSC als GitHub wil ik na een dag werken aan mijn code deze committen naar GitHub. Zo kan ik zowel de student-assistenten als docenten mee laten kijken naar mijn gemaakte progressie en ondersteunen bij eventuele problemen. 
 
 Om dit te kunnen uitvoeren maak ik gebruik van de commandline. Zo gebruik ik dit ook om binnen mijn mappen structuur te komen, bijvoorbeeld als in een npm moet installeren. 

@@ -23,6 +23,6 @@
 * Client-side Component
 
 # Meta
-* Feedback
+* [Feedback](https://github.com/KyaraFrankena/project_tech/wiki/Feedback)
 * [Process](https://github.com/KyaraFrankena/project_tech/wiki/Process)
 * Resources

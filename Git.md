@@ -1,14 +1,17 @@
 🚶🏼‍♀️ ****Git strategie****
 ----
 
+Bij het werken binnen mijn concept, heb ik zoals eerder al beschreven gekozen om de focus te leggen de oude feature 'liken' 
+
+
 **Hoe ga je commit-bericht schrijven?**
 
 Volgens de artikelen die ik heb gelezen zul je bij het maken van een commit-bericht rekening moeten houden met een aantal standaard regels.
-> * Niet meer dan 50-75 tekens gebruiken (bij meer krijg je hier zelf een melding van ter herinnering).
-> * Onderwerp regel nooit afsluiten met een punt achter de zin.
-> * Gebruik een hoofdletter bij elke nieuwe regel, opsomming etc.
-> * Gebruik de gebiedende wijs in de onderwerpregel. 
-> * Gebruik het lichaam van je commit-bericht om uit te leggen wat en waarom vs. hoe?
+* Niet meer dan 50-75 tekens gebruiken (bij meer krijg je hier zelf een melding van ter herinnering).
+* Onderwerp regel nooit afsluiten met een punt achter de zin.
+* Gebruik een hoofdletter bij elke nieuwe regel, opsomming etc.
+* Gebruik de gebiedende wijs in de onderwerpregel. 
+* Gebruik het lichaam van je commit-bericht om uit te leggen wat en waarom vs. hoe?
 
 
 

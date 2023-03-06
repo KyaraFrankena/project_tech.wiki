@@ -1,46 +1,34 @@
 🚶🏼‍♀️ ****Git strategie****
 ----
 
-Bij het werken binnen mijn concept, heb ik zoals eerder al beschreven gekozen om de focus te leggen de oude feature 'liken' 
-
+Bij het werken binnen mijn concept, heb ik zoals eerder al beschreven, gekozen om de focus te leggen de feature 'liken'. Hierbij bevinden zich verder geen verschillende takken, het gaat echt om het doel: Het liken van interieur inspiratie naar keuze. 
+Bij het werken aan mijn code binnen Visual Studio Code is het zo nu en dan ook tijd om dit op mijn GitHub te plaatsen. Daarbij hoort vaak ook een commit bericht.
 
 **Hoe ga je commit-bericht schrijven?**
+<br>Volgens de artikelen die ik heb gelezen zul je bij het maken van een commit-bericht rekening moeten houden met een aantal standaard regels.
 
-Volgens de artikelen die ik heb gelezen zul je bij het maken van een commit-bericht rekening moeten houden met een aantal standaard regels.
 * Niet meer dan 50-75 tekens gebruiken (bij meer krijg je hier zelf een melding van ter herinnering).
 * Onderwerp regel nooit afsluiten met een punt achter de zin.
 * Gebruik een hoofdletter bij elke nieuwe regel, opsomming etc.
 * Gebruik de gebiedende wijs in de onderwerpregel. 
 * Gebruik het lichaam van je commit-bericht om uit te leggen wat en waarom vs. hoe?
 
+Hierboven staan dus de regels waar een commit bericht minimaal aan moet voldoen, daarbij komt natuurlijk ook de vraag: **Wanneer doe ik dit? **
+Om ervoor te zorgen dat ik mijn werk altijd twee maal op kan slaan, zowel in VSC als GitHub wil ik na een dag werken aan mijn code deze committen naar GitHub. Zo kan ik zowel de student-assistenten als docenten mee laten kijken naar mijn gemaakte progressie en ondersteunen bij eventuele problemen. 
 
+Om dit te kunnen uitvoeren maak ik gebruik van de commandline. Zo gebruik ik dit ook om binnen mijn mappen structuur te komen, bijvoorbeeld als in een npm moet installeren. 
+In dit geval is het ook mogelijk om hiermee je documenten toe te voegen, committen, en sturen of terwijl: **Git Add, Git commit, Git Push.**
 
- **Ga je issues of projecten gebruiken?**
+Bij het installeren binnen GitHub ondervond ik een aantal 'problemen' maar die zijn er om opgelost te worden. Daarom heb ik voor het pushen naar GitHub gekozen voor een Access token. Via deze manier kan ik alsnog mijn werk delen op mijn eigen repositorie. 
 
-Persoonlijk gaat mijn voorkeur uit naar het gebruik van issues. Je hebt hierbinnen veel opties om nu een duidelijk overzicht voor jezelf maar eventueel later bij het samenwerken met andere ook. Je kan **etiketten & mijlpalen toevoegen, problemen toewijzen, onderdelen toevoegen aan een project en eventueel communiceren**.
-
-
-Met mijn **uiteindelijke strategie** zal ik mij bij het uitwerken van het commit-bericht bijvoorbeeld, houden aan de bovenstaande vuistregels. Zorgen voor consistentie, duidelijke en gestructureerde uitwerkingen van al mijn werk.  
-
-
-
-
+ 
 
 
 
 
 
----
-Write about how you version control your application.
 
-Do you use different branches for different features?
-How do you write your commit messages?
-When do you commit?
-Additionally you can explain how you use GitHub.
 
-Do you use the commandline and what commands do you typically use?
-Do you use a GUI or the version control build into your code editor?
-Did you encouter any problems while setting up GitHub?
 
-Are you using SSH or personal access token?
-Did you have any merge conflicts or problems when merging?
+
+

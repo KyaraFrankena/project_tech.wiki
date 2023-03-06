@@ -24,5 +24,5 @@
 
 # Meta
 * Feedback
-* Process
+* [Process](https://github.com/KyaraFrankena/project_tech/wiki/Process)
 * Resources

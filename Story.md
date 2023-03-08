@@ -1,24 +1,25 @@
-📱 ****Job Story****
+💡 ****Job Story****
 ----
 
-Aan mijn concept, het bieden van interieur inspiratie door middel van een applicatie, heb ik de feature '**liken**' gehangen. Het kunnen liken van het interieur wat jou inspiratie biedt en dat je wellicht kan gebruiken. 
+Voor mijn concept heb ik een aantal Job Stories bedacht, waarvan ik er vervolgens 1 zal gaan kiezen om uit te werken. Hieronder zal ik ze formuleren. 
 
-Als ik mijn concept vergelijk met de applicatie van **Westwing**, zie je dat zij werken met inspiratie beelden die passend zijn bij de producten die zij verkopen. Het zijn vaak mooie afbeeldingen die laten zien hoe je een bepaald product kan stylen in een ruimte en hoe de losse elementen samen een mooi geheel kunnen vormen.
+Tijdens het opstellen van mijn Job Stories gebruik ik telkens hetzelfde template als opzetje:
+<br>**Wanneer ik ... dan wil ik...zodat...**
 
-Daarnaast werken zij ook veel met het **liken** van producten die dan vervolgens in een soort **'wishlist'** worden geplaatst. Dit is overigens wel alleen op de website mogelijk en **niet binnen de applicatie zelf**, hij stuurt je dan door naar de desbetreffende link. Ze laten samenwerkingen met andere merken en nieuwe verwachte collectie zien met een knop erbij om het door te kunnen sturen, op te kunnen slaan in je notities en of herinneringen. 
-
-Ze maken een duidelijke link vanuit hun applicatie naar de website, zo zorgen ze ervoor dat het voor iedereen wat wils heeft. De een shopt liever via de applicatie zelf en de ander liever via een dienst als safari binnen een mobiele telefoon. 
-
-
-De **Job story's** die ik heb gecreëerd op basis van de verzamelde informatie zijn 
-
-> 1. Wanneer de gebruiker vanuit een locatie naar keuze een moodboard wilt creëren als inspiratie om alvast ideeën te verzamelen voor later.
-> 1. Wanneer de gebruiker het moeilijk vind om losse elementen samen voor zich te zien, inspiratie op kan doen door te kijken naar gestylde kamers zodat hij/zij dit zelf ook kan toepassen. 
-> 1. Wanneer de gebruiker zich wilt oriënteren op nog niet ontdekte stylen kan hij/zij inspiratie opdoen binnen een applicatie om zo het zicht te vergrooten op interieur kennis. 
-> 1. Wanneer de gebruiker geen mogelijkheid heeft tot vervoer naar een woonwinkel maar wel interieur inspiratie op wilt doen, kan hij/zij een breed scala aan stylen via een applicatie bekijken. 
-> 1. Wanneer de gebruiker de indeling binnen het huis wil veranderen en inspiratie op wilt doen hoe dit eventueel anders met vrijwel dezelfde producten die overeen komen met een afbeelding binnen de applicatie. 
-
-De Job Story waar ik uiteindelijk mee verder wil werken is:  
+* **Wanneer ik** mijn kamer wil veranderen **dan wil ik** dat alles in dezelfde stijl is **zodat** het een mooi geheel vormt. 
+* **Wanneer ik** een inspiratiebeeld heb gevonden **dan wil ik** deze een like kunnen geven **zodat** deze 'snel' terug te vinden is.
+* **Wanneer ik** de app open **dan wil i**k een breed scala aan interieur inspiratie zien **zodat** ik de 'juiste' keuze kan maken.
+* **Wanneer ik** een interieur beeld heb geliked **dan wil ik** hierover meer informatie lezen/zien **zodat** ik dit beter kan begrijpen.
+* **Wanneer ik** een vraag heb over een interieur beeld **dan wil ik** met maker kunnen chatten **zodat** ik mijn vragen kan stellen en daardoor duidelijkheid heb.
 
 
+De Job Story waar ik uiteindelijk mee verder wil gaan werken is: 
+* **Wanneer ik** een inspiratiebeeld heb gevonden **dan wil ik** deze een like kunnen geven **zodat** deze 'snel' terug te vinden is.
+
+Persoonlijk denk ik dat deze Job Story goed kan aansluiten op de feature van de applicatie, namelijk liken. Het draait om het bieden van inspiratie, als het passend genoeg is bij de gebruiker en hij/zij denkt hier iets mee te kunnen doen krijgt het een like en kan het zo op een overzichtpagina verschijnen waar alle gelikte interieur inspiratie beelden zichtbaar zullen zijn. Het bieden van een duidelijk overzicht. 
+
+Nu ik mijn Job Story heb gekozen kan ik deze verder gaan uitwerken binnen mijn [Requirement list](https://github.com/KyaraFrankena/project_tech/wiki/Requirements).
+
+
+![jobstory](https://user-images.githubusercontent.com/112865106/223805173-44d0bd22-2a24-4f40-ab00-51023d3841bb.png)
 

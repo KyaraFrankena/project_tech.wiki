@@ -13,7 +13,8 @@ Om een iets beter beeld te krijgen bij het concept wat ik momenteel voor ogen zi
 ----
 
 **Hi-Fi wireframes (uitgewerkt)**
-<br>Onderstaand zijn mijn Hi-Fi wireframes zichtbaar, binnen mijn [Design & Styling](https://github.com/KyaraFrankena/project_tech/wiki/Design) zal ik hier gedetailleerder op mijn gemaakte keuzes terug komen.
+<br>Onderstaand zijn mijn Hi-Fi wireframes zichtbaar, die ik verder mee zal nemen bij het opmaken van mijn pagina's binnen VSC.
+Op mijn [Design & Styling](https://github.com/KyaraFrankena/project_tech/wiki/Design) pagina zal ik gedetailleerder op mijn gemaakte keuzes terug komen (moodboard & styleguide).
 
 <img src="https://user-images.githubusercontent.com/112865106/222957183-aeb585d5-d90b-4cc1-86ac-51c11c039237.png" width="20%" height="20%">
 <img src="https://user-images.githubusercontent.com/112865106/222957500-a41908ff-5474-4ed9-9194-732122760ec9.png" width="20%" height="20%">

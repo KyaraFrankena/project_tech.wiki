@@ -20,7 +20,7 @@ Om mijn gekozen **Job Story** verder toe te kunnen lichten maak ik gebruik van e
 * De applicatie moet de optie kunnen bieden om de losse producten binnen het interieur beeld aan te kunnen schaffen.  
 
 
-Nu ik mijn requirements heb vastgesteld kan ik dit verder gaan uitwerken in mijn [interface](https://github.com/KyaraFrankena/project_tech/wiki/Interface).
+Nu ik mijn requirements heb vastgesteld kan ik dit verder gaan uitwerken binnen mijn [interface](https://github.com/KyaraFrankena/project_tech/wiki/Interface).
 
  
 

@@ -22,6 +22,12 @@
 * [API's research](https://github.com/KyaraFrankena/project_tech/wiki/Api)
 * Client-side Component
 
+# Weekly recap
+* Week 1
+* Week 2
+* Week 3 
+* Week 4
+
 # Meta
 * [Feedback](https://github.com/KyaraFrankena/project_tech/wiki/Feedback)
 * [Process](https://github.com/KyaraFrankena/project_tech/wiki/Process)

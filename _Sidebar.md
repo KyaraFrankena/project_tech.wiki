@@ -1,5 +1,6 @@
 # Concept
 * [Ideas and Concept](https://github.com/KyaraFrankena/project_tech/wiki/Concept) 
+* [Competition research](https://github.com/KyaraFrankena/project_tech/wiki/Competition-research)
 * [Target Audience](https://github.com/KyaraFrankena/project_tech/wiki/Audience)
 * [Job Stories](https://github.com/KyaraFrankena/project_tech/wiki/Story)
 * [Requirements](https://github.com/KyaraFrankena/project_tech/wiki/Requirements)

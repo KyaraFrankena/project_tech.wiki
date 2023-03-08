@@ -10,6 +10,6 @@ Zoals je kan zien binnen mijn mindmap kon ik op dat moment nog alle kanten op, d
 
 Na lang denken kwam ik op het volgende concept: Het bieden van interieur inspiratie, vanuit 'experts' via een applicatie. De gebruiker kan, door het geven van een like aan een interieur inspiratie beeld, het snel terug vinden op de 'likepagina', nieuwe stylen ontdekken binnen de applicatie en mocht het goed bevallen het eventueel toepassen binnen een ruimte in huis. De werking binnen de applicatie zal eenvoudig ter werk gaan en daardoor ook toegankelijk voor een grote doelgroep. 
 
-Bij mijn concurrentie onderzoek zal ik toelichten met welke websites/applicaties ik mijn concept heb vergeleken en waar ik eventueel inspiratie vandaan haal voor mijn eigen design.  
+Bij mijn [Competition research](https://github.com/KyaraFrankena/project_tech/wiki/Competition-research) zal ik toelichten met welke websites/applicaties ik mijn concept heb vergeleken en waar ik eventueel inspiratie vandaan haal voor mijn eigen design.  
 
 

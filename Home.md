@@ -1,6 +1,8 @@
  🙋🏼‍♀️ Hi, welcome to my wiki!
 ---
 
+**MaeveInterior, de application voor interieur inspiratie.**
+
 ![wikibeeld1](https://user-images.githubusercontent.com/112865106/223773527-cb64b65c-04aa-4e7c-b9e3-42040148c0b3.png)
 
 

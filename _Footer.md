@@ -1,1 +1,1 @@
-Wiki voor Block Tech - Kyara Frankena - Tech1
+Wiki voor Blok Tech - Kyara Frankena - Tech1

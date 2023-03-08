@@ -10,6 +10,8 @@ Om een iets beter beeld te krijgen bij het concept wat ik momenteel voor ogen zi
 <img src="https://user-images.githubusercontent.com/112865106/223854806-ee07a186-f006-41df-a4e5-df858780e127.png" width="20%" height="20%">
 <img src="https://user-images.githubusercontent.com/112865106/223854843-08de449f-8d0a-4e75-bdea-f9fc14be5d85.png" width="20%" height="20%">
 
+----
+
 **Hi-Fi wireframes (uitgewerkt)**
 <br>Onderstaand zijn mijn Hi-Fi wireframes zichtbaar, binnen mijn [Design & Styling](https://github.com/KyaraFrankena/project_tech/wiki/Design) zal ik hier gedetailleerder op mijn gemaakte keuzes terug komen.
 

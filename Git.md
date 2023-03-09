@@ -1,5 +1,18 @@
-🚶🏼‍♀️ ****Git strategie****
+🚶🏼‍♀️ ****Git****
 ----
+
+**Version controle.**
+<br>Version controle kan je zien als een soort database, die voor jou elke wijziging die er is gemaakt bijhoudt. Je kan oudere versies terug halen, als een fout wordt gemaakt is dit geen probleem want dan kunnen de eerder gemaakte bestanden terug gehaald worden en hiermee ben je ook niet tot last bij eventuele andere teamleden.
+
+
+**Git.**
+
+
+
+
+
+
+
 
 Bij het werken binnen mijn concept, heb ik zoals eerder al beschreven, gekozen om de focus te leggen de feature 'liken'. Hierbij bevinden zich verder geen verschillende takken, het gaat echt om het doel: Het liken van interieur inspiratie naar keuze. 
 Bij het werken aan mijn code binnen Visual Studio Code is het zo nu en dan ook tijd om dit op mijn GitHub te plaatsen. Daarbij hoort vaak ook een commit bericht.

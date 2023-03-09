@@ -14,6 +14,8 @@ Bij het bedenken en keuzes maken van mijn concept heb ik ook onderzoek gedaan na
 ----
 
 **Zara Home**
+<br>Binnen de applicatie van Zara Home merk je een hele andere sfeer. Al het interieur inspiratie beeld wat ze bieden is erg minimalistisch. Wel zie je direct een beschrijving van het product en de daarbijbehorende prijs. Wanneer je vervolgens een product heb geselecteerd, bieden ze je extra informatie, het zien van de afmetingen, omschrijving van het product en een eventuele like en deel optie. Het nadeel bij het willen liken van, in dit geval de stoel, is dat je eerst een account moet aanmaken. Dit is niet bij elke applicatie nodig en vind ik persoonlijk dan ook een minpuntje...
+<br>Na het zien van deze applicatie zou ik als inspiratie het overzichtelijke en bijna tegen het chique aan presenteren van de producten willen meenemen.
 
 <img src="https://user-images.githubusercontent.com/112865106/223864621-0b45c786-3639-4d6a-9200-bdd42b603769.PNG" width="15%" height="15%">
 <img src="https://user-images.githubusercontent.com/112865106/223864629-00a95b5c-0963-450e-8d62-a667ce0d4287.PNG" width="15%" height="15%">
@@ -23,7 +25,8 @@ Bij het bedenken en keuzes maken van mijn concept heb ik ook onderzoek gedaan na
 ----
 
 **Riviera Maison**
-
+<br>Zodra je binnen komt op de applicatie van Riviera Maison krijg je direct al veel inspiratie beeld op je af. Afbeeldingen met nieuwe collecties, hoe je bepaalde items kan stylen etc. Ook kan je kiezen voor het openen van het lookbook. Een erg bijzondere optie omdat je hiermee kunt 'lopen' door de ruimte. Het geeft een beetje het gevoel alsof je door de showroom loopt vanaf je huidige locatie. Als je dan vervolgens verder gaat kijken naar de huidige collectie bieden ze een duidelijk overzicht en zodra je op een product naar keuze hebt geklikt krijg je de optie om meer informatie te kunnen zien, te liken of delen en hem eventueel te bestellen. Bij het geven van een like komt er groot in beeld een hartje te staan (zie afbeelding) en wordt hij automatisch toegevoegd aan je favorieten. Die overzichtpagina heeft dezelfde look and feel als de pagina met alle producten en bied daardoor een mooi geheel.
+<br>De inspiratie die ik uit deze app mee zou willen nemen is het geven van een duidelijk overzicht, iets meer te kunnen doen met alleen maar een like en in de toekomst eventueel een real life ervaring te willen geven bij het lopen door een showroom. 
 <img src="https://user-images.githubusercontent.com/112865106/223864964-025c018b-bc01-4edd-95ae-e75bcc043f96.PNG" width="15%" height="15%">
 <img src="https://user-images.githubusercontent.com/112865106/223864972-5751f538-d872-4ef8-8694-f68d0733d9fb.PNG" width="15%" height="15%">
 <img src="https://user-images.githubusercontent.com/112865106/223864978-785801ce-cdf6-440f-a9e0-401dd40657e0.PNG" width="15%" height="15%">

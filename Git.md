@@ -6,33 +6,31 @@
 
 
 **Git.**
+<br>Om mijn version controle te kunnen laten werken maak ik gebruik van **Git**. Hiermee kan ik mijn documenten 'opsturen' naar GitHub, je kan het zien als een soort open source version controle system. Door binnen mijn terminal een combinatie te maken van **add, commit en push** zorg ik ervoor dat ik mijn geüpdatet documenten kan delen binnen mijn GitHub. 
 
+----
 
+**Git strategies.**
+<br>Het maken van commits is geheel persoonlijk. Het is daarbij wel handig om bepaalde afspraken met jezelf te maken en deze vooral echt na te komen. Het kan namelijk uiteindelijk alleen maar in je voordeel werken. 
 
+**Commit message.**
+Zoals ik net al beschreef is het goed om met jezelf afspraken te maken over wanneer je een commit doet. Zelf vind ik het handig om dit te doen als ik een hele dag aan mijn code heb gezeten, om dit dan te committen naar mijn GitHub. Zo zorg ik ervoor dat ik altijd mijn oudere versies terug kan halen als ik de dag erna een fout heb gemaakt die ik dan niet meer terug kan draaien.
 
-
-
-
-
-Bij het werken binnen mijn concept, heb ik zoals eerder al beschreven, gekozen om de focus te leggen de feature 'liken'. Hierbij bevinden zich verder geen verschillende takken, het gaat echt om het doel: Het liken van interieur inspiratie naar keuze. 
-Bij het werken aan mijn code binnen Visual Studio Code is het zo nu en dan ook tijd om dit op mijn GitHub te plaatsen. Daarbij hoort vaak ook een commit bericht.
-
-**Hoe ga je commit-bericht schrijven?**
-<br>Volgens de artikelen die ik heb gelezen zul je bij het maken van een commit-bericht rekening moeten houden met een aantal standaard regels.
-
+Bij het schrijven van een commit message komen wel wat standaard regels kijken.
 * Niet meer dan 50-75 tekens gebruiken (bij meer krijg je hier zelf een melding van ter herinnering).
 * Onderwerp regel nooit afsluiten met een punt achter de zin.
 * Gebruik een hoofdletter bij elke nieuwe regel, opsomming etc.
 * Gebruik de gebiedende wijs in de onderwerpregel. 
 * Gebruik het lichaam van je commit-bericht om uit te leggen wat en waarom vs. hoe?
 
-Hierboven staan dus de regels waar een commit bericht minimaal aan moet voldoen, daarbij komt natuurlijk ook de vraag: **Wanneer doe ik dit?**
-Om ervoor te zorgen dat ik mijn werk altijd twee maal op kan slaan, zowel in VSC als GitHub wil ik na een dag werken aan mijn code deze committen naar GitHub. Zo kan ik zowel de student-assistenten als docenten mee laten kijken naar mijn gemaakte progressie en ondersteunen bij eventuele problemen. 
 
-Om dit te kunnen uitvoeren maak ik gebruik van de commandline. Zo gebruik ik dit ook om binnen mijn mappen structuur te komen, bijvoorbeeld als in een npm moet installeren. 
-In dit geval is het ook mogelijk om hiermee je documenten toe te voegen, committen, en sturen of terwijl: **Git Add, Git commit, Git Push.**
-
-Bij het installeren binnen GitHub ondervond ik een aantal 'problemen' maar die zijn er om opgelost te worden. Daarom heb ik voor het pushen naar GitHub gekozen voor een Access token. Via deze manier kan ik alsnog mijn werk delen op mijn eigen repositorie. 
+**Cli**
+<br>Om mijn werk te kunnen committen naar GitHub heb ik ervoor gekozen om mijn terminal te gebruiken. Waarom? Dit is de manier hoe ik hem heb aangeleerd en tot op heden nog steeds goed voor mij werkt, never change a winning team right?
+Het stappenplan wat ik altijd gebruik binnen mijn terminal gaat als volgt:
+1. Ga naar de juiste map met ```ls``` en ```cd```
+1. Git add . (de punt om de gehele map mee te nemen, mocht je 1 document willen doen vervang je de . door de bestandsnaam)
+1. Git commit -m 'hier komt de commit message, je aanpassing'
+1. Git push
 
  
 

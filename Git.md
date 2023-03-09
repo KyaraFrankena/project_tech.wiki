@@ -14,7 +14,7 @@
 <br>Het maken van commits is geheel persoonlijk. Het is daarbij wel handig om bepaalde afspraken met jezelf te maken en deze vooral echt na te komen. Het kan namelijk uiteindelijk alleen maar in je voordeel werken. 
 
 **Commit message.**
-Zoals ik net al beschreef is het goed om met jezelf afspraken te maken over wanneer je een commit doet. Zelf vind ik het handig om dit te doen als ik een hele dag aan mijn code heb gezeten, om dit dan te committen naar mijn GitHub. Zo zorg ik ervoor dat ik altijd mijn oudere versies terug kan halen als ik de dag erna een fout heb gemaakt die ik dan niet meer terug kan draaien.
+<br>Zoals ik net al beschreef is het goed om met jezelf afspraken te maken over wanneer je een commit doet. Zelf vind ik het handig om dit te doen als ik een hele dag aan mijn code heb gezeten, om dit dan te committen naar mijn GitHub. Zo zorg ik ervoor dat ik altijd mijn oudere versies terug kan halen als ik de dag erna een fout heb gemaakt die ik dan niet meer terug kan draaien.
 
 Bij het schrijven van een commit message komen wel wat standaard regels kijken.
 * Niet meer dan 50-75 tekens gebruiken (bij meer krijg je hier zelf een melding van ter herinnering).

@@ -35,7 +35,7 @@ Bij het bedenken en keuzes maken van mijn concept heb ik ook onderzoek gedaan na
 ----
 
 **Conclusie**
-Na het doen van wat concurrentie onderzoek heb ik een aantal punten die ik mee zou willen nemen binnen mijn applicatie namelijk:
+<br>Na het doen van wat concurrentie onderzoek heb ik een aantal punten die ik mee zou willen nemen binnen mijn applicatie namelijk:
 * Inspiratie van snel kunnen liken vanuit **Westwing**.
 * Inspiratie van overzichtelijkheid bieden vanuit **Zara Home**.
 * Inspiratie van iets meegeven aan de like vanuit **Riviera Maison**.

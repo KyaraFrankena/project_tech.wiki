@@ -10,12 +10,11 @@ Om te beginnen met een **code editor**.
 
 
 Zoals ik ook al bij mijn concept heb beschreven, heb ik bij mijn applicatie te maken met een grote doelgroep. Niet direct een groot verschil in leeftijden (22 tot 35 jaar) maar wel omdat ik te maken heb met zowel mannen als vrouwen. Dit is vooral bij de styling van mijn applicatie belangrijk. 
-Bij mijn Interface en Design & Styling pagina (binnen mijn sidebar) ga ik hier ook nog verder op detail in en is mijn Hi-Fi design en moodboard & styleguide duidelijk zichtbaar. 
-<br>Als font voor maak ik gebruik van Boowie (regular) en Poppins (gehele font-familie). 
+Bij mijn [Interface](https://github.com/KyaraFrankena/project_tech/wiki/Interface) en [Design & Styling](https://github.com/KyaraFrankena/project_tech/wiki/Design) pagina's ga ik hier ook nog verder op detail in en zijn mijn Lo-Fi & Hi-Fi design, moodboard & styleguide en mijn verder gemaakte keuzes voor mijn applicatie duidelijk zichtbaar. 
 
 
 
-Hoe ik alles eruit wil laten zien qua vormgeving, plaatsing etc, is waar te nemen bij mijn Interface en Design & Styling pagina. Hier heb ik een moodboard & styleguide en mijn Lo-Fi/Hi-Fi schermen geplaatst om een beeld te kunnen geven van de richting die ik op wil gaan. 
+
 
 
 

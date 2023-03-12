@@ -1,20 +1,35 @@
 🙈 ****Linters****
 ----
 
-**Linters** kan je binnen je werk in een code editor beschouwen als een soort 'hulpje'. Hij **controleert** namelijk je geschreven inhoud en bied een **eventuele waarschuwing** mocht dit nodig zijn. Je code wordt **inhoudelijk gecheckt op problemen en fouten**. 
-
-Naast **linters** heb je ook nog **formatters**. Om verwarring te voorkomen zal ik deze ook nog even toelichten. Formatters zorgen ervoor dat je code **leesbaar** is en **netjes inspringt** (semantisch).
-
-Binnen Visual Studio Code is vrijwel direct zichtbaar mocht je een fout in je code hebben staan, iets nog niet heb afgesloten of een eventuele spelfout hebben gemaakt. Je ziet dat bij de naam van je document vaak een verkleuring ontstaat van de naam zelf met het aantal fouten dat er zijn gemaakt. Probeer het maar eens uit in je CSS document bijvoorbeeld. 
-
-Om deze linters te kunnen gebruiken binnen mijn code hoef ik in principe niet veel te installeren. Het programma, Visual Studio Code, helpt vanuit zichzelf al vanuit veel hoeken mee. 
+**Wat zijn linters?**
+<br>Linters kan je beschouwen als een soort hulpje, ze zorgen ervoor dat je code clean is en behoeden je op eventueel errors die plaatsvinden. Dit kan voor vrijwel alle vormen van code (HTML/CSS/JS etc). 
+Om uit te zoeken welke voor mij het beste zou werken heb ik 3 linters naast elkaar gelegd en wat voordelen van elke op een rijtje gezet. 
 
 
-Mijn regels binnen het gebruik van linters en formatters zijn: 
+**ESLint** 
+<br>ESLint is een gebruikersinterfacetool die de mogelijkheid bied om je code consistenter te maken en fouten te voorkomen. Het is zo ontworpen dat alle regels volledig kunnen worden ingeschakeld waardoor het voor ontwikkelaars gemakkelijker word om 'verdachte' code te identificeren. 
+<br>Een aantal voordelen van ESLint zijn
+* Je zal bugs en fouten vinden voordat het zich voordoet
+* Je code zal consistenter zijn
+* Het is volledig inplugbaar
+<br>Waarom ik heb gekozen voor ESLint? Het scoort ten opzichte van andere linters erg hoog en is goed te draaien naar je eigen wensen en voorkeuren, het is een populaire linter. 
 
-* Controleer je code goed, sluit een tag af.
-* Zie je een foutmelding, los deze direct op.
-* Blijf rustig en behoud het overzicht. 
+**Stylelint** 
+<br>Ook heb ik voor mijn CSS, onderzoek gedaan naar: Stylelint. Ik heb voor deze gekozen om die direct naar boven kwam toen ik op het internet zocht naar een css linter. Het heeft een hoge populariteit en heeft veel uitgebreide opties, zoals:  
+* Bevat meer dan 100 ingebouwde regels
+* Lost automatisch problemen op waar mogelijk
+* Kan worden aangepast naar persoonlijke behoeftes
+
+
+**Beautify** 
+<br>Beautify is een linter die je ondersteund bij het overzichtelijk houden van je code, waarbij het let op onder andere de leesbaarheid zodat andere partijen hier eventueel ook direct mee aan de slag zouden kunnen gaan. Het zal je helpen met de opbouw van je code, maar niet met bijvoorbeeld een error. 
+
+
+-----
+**Conclusie** 
+<br>Momenteel heb ik, als ik kijk naar de code waarmee ik werk, de minste ervaring opgebouwd met het schrijven van JavaScript. Daarom heb ik ervoor gekozen om ESLint als linter te gebruiken. Mocht ik hier en daar dan wat foutjes maken, zal ik er op gewezen worden door mijn linter. 
+
+
 
 
 

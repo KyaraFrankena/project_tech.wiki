@@ -16,7 +16,7 @@
 # Server-side
 * [Templating engine](https://github.com/KyaraFrankena/project_tech/wiki/Templating)
 * [Application Structure](https://github.com/KyaraFrankena/project_tech/wiki/Structure)
-* Database structure
+* [Database structure](https://github.com/KyaraFrankena/project_tech/wiki/Databas)
 
 # Client-side
 * Progressive Enhancement

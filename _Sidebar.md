@@ -21,7 +21,7 @@
 # Client-side
 * Progressive Enhancement
 * [API's research](https://github.com/KyaraFrankena/project_tech/wiki/Api)
-* Client-side Component
+* [Client-side Component](https://github.com/KyaraFrankena/project_tech/wiki/Component#component)
 
 # Weekly recap
 * Week 1

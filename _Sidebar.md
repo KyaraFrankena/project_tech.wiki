@@ -19,7 +19,7 @@
 * [Database structure](https://github.com/KyaraFrankena/project_tech/wiki/Database)
 
 # Client-side
-* Progressive Enhancement
+* [Progressive Enhancement](https://github.com/KyaraFrankena/project_tech/wiki/Enhancement)
 * [API's research](https://github.com/KyaraFrankena/project_tech/wiki/Api)
 * [Client-side Component](https://github.com/KyaraFrankena/project_tech/wiki/Component#component)
 

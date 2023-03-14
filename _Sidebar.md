@@ -32,4 +32,4 @@
 # Meta
 * [Feedback](https://github.com/KyaraFrankena/project_tech/wiki/Feedback)
 * [Process](https://github.com/KyaraFrankena/project_tech/wiki/Process)
-* Resources
+* [Resources](https://github.com/KyaraFrankena/project_tech/wiki/Resources)

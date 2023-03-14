@@ -2,8 +2,7 @@
 ----
 
 Voordat ik mijn research over API's zal toelichten is het wellicht eerst handig om te vertellen wat het eigenlijk inhoudt. 
-
-Een **API, Application Programmering Interface**, wordt gebruikt om door middel van een geformaliseerde manier gegevens uit te wisselen binnen diverse apps. Je kan het ook wel zien als een soort brenger van de boodschap tussen twee partijen. 
+<br>Een **API, Application Programmering Interface**, wordt gebruikt om door middel van een geformaliseerde manier gegevens uit te wisselen binnen diverse apps. Je kan het ook wel zien als een soort brenger van de boodschap tussen twee partijen. 
 
 Je kan binnen een API ook te maken hebben met **Native API's**. Dit houdt in dat deze echt alleen beschikbaar zijn voor een bepaald besturingssysteem. Denk aan een applicatie die je alleen binnen de App Store (Apple) kan downloaden, wat niet mogelijk is binnen de Google Play Store (Android). 
 
@@ -46,14 +45,7 @@ De **7 meest populaire Third Party API's** zijn:
 ---
 
 Binnen mijn eigen concept en daarbij horende feature zal ik ook gebruik gaan maken van API's. 
-
-De volgende API's zouden eventueel van toepassing kunnen zijn:
-* De resize observer (mocht ik mijn applicatie responsive willen maken)
-* Dom API
-* Local font acces
-* Vibration (bij het liken van interieur inspiratie)
-
----
+<br>Ik heb gekozen om een api te doen met quotes over 'home'.
 
 
 

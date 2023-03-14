@@ -11,11 +11,8 @@ De **styleguide**.
 
 
 <img src="https://user-images.githubusercontent.com/112865106/221912230-98747032-1414-44bc-935a-03bbb8ccb8e3.jpg" width="25%" height="20%">
-<img src="https://user-images.githubusercontent.com/112865106/221915599-e4b9ef1b-0fbb-4868-b21e-87c111971f25.jpg" width="50%" height="50%">
+<img src="https://user-images.githubusercontent.com/112865106/225149243-8d2c1762-46dc-48c3-abc6-0b49fc81cf5f.png" width="50%" height="50%">
 
-
-
- 👩🏼‍💻 Voor het vullen van mijn moodboard en styleguide heb ik gebruik gemaakt van **Pinterest, Unsplash en Freepik**. 
 
 
 

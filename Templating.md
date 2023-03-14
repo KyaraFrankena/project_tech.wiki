@@ -17,12 +17,4 @@ Hieronder is een overzicht te zien van ```HBS``` en ```EJS``` code
 <img width="479" alt="Schermafbeelding 2023-02-22 om 15 08 48" src="https://user-images.githubusercontent.com/112865106/220645105-cf6f2bec-ca7b-4d4e-9a7b-d592135e5aee.png">
 
 
-> 👩🏼‍💻 https://handlebarsjs.com/guide/#nested-input-objects
 
-> https://javascript.plainenglish.io/handlebars-eta-ejs-1623a6140e56
-
-> https://www.slant.co/versus/181/184/~handlebars-js_vs_ejs
-
-> https://gargaryan82000.medium.com/what-is-template-engine-difference-between-handlebars-and-ejs-templating-in-node-js-cb9cdd7cacb7#:~:text=Advantages%20Of%20Using%20Handlebars,With%20Collaboration%20Of%20Express%20JS
-
-> https://ambrero.nl/kennis/handlebars

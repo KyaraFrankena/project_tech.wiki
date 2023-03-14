@@ -12,7 +12,7 @@ Daarnaast heb ik ook **mensen in mijn omgeving** die zich bevinden binnen de doe
 Ook vind de doelgroep het fijn om al een soort moodboard voor zichzelf te kunnen creëren met elementen/ ruimtes of overige interieur inspiratie om dit vervolgens in latere keuzes mee te kunnen nemen. 
 
 Naast het opdoen van inspiratie bezoekt deze doelgroep zeker ook wel eens een woonwinkel of iets dergelijks. Toch start het vaak bij het opdoen van inspiratie via een applicatie, social media of aanbevelingen uit de vertrouwde omgeving.  
-> 👩🏼‍💻 https://www.adformatie.nl/interne-communicatie/ook-millennial-man-bemoeit-zich-met-interieur 
+
      
 
 

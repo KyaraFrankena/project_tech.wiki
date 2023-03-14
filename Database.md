@@ -9,7 +9,9 @@ Een database kan je zien als een grote collectie die allerlei gegevens verzameld
 
 Onderstaand zie je een schematische opzet van hoe ik mijn database zal inrichten. Het is niet al te complex en bestaat uit twee collecties: de interieur inspiratie en de gebruikers (users). In mijn 'collectie' interieur inspiratie staat per inspiratie een afbeelding, interieur naam en interieur locatie. De user bestaat momenteel nog maar uit één persoon. Omdat ik mij tijdens dit concept focus op de feature liken, heb ik de gebruikers (users) verder niet uitgewerkt.
 
-<br><img src="https://user-images.githubusercontent.com/112865106/224575893-12d5a429-2ba4-4344-8eb3-18ffc94ba5a3.png" width="50%" height="50%">
+<br><img src="https://user-images.githubusercontent.com/112865106/225143385-745a8c21-cef8-44ac-86c2-bb11fbbd83db.png" width="70%" height="70%">
+
+
 
 
 

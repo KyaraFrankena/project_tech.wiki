@@ -44,7 +44,7 @@ De **7 meest populaire Third Party API's** zijn:
 
 ---
 
-Binnen mijn eigen concept en daarbij horende feature zal ik ook gebruik gaan maken van een API. Ik heb gekozen om een quote API toe te voegen op mijn startpagina (index.hbs), die bij het herladen van mijn applicatie een nieuwe quote over 'home' zal inladen. 
+Binnen mijn eigen concept en daarbij horende feature zal ik ook gebruik gaan maken van een API. Ik heb gekozen om een **quote API** toe te voegen op mijn startpagina (index.hbs), die bij het herladen van mijn applicatie een nieuwe quote over 'home' zal inladen. 
 
 
 

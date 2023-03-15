@@ -34,6 +34,21 @@ Progressive enhancement
 * https://www.shopify.com/partners/blog/what-is-progressive-enhancement-and-why-should-you-care
 * https://developer-mozilla-org.translate.goog/en-US/docs/Glossary/Progressive_Enhancement?_x_tr_sl=en&_x_tr_tl=nl&_x_tr_hl=nl&_x_tr_pto=sc
 
+
+API 
+* https://www.telerik.com/blogs/angular-basics-10-helpful-native-web-apis-every-new-javascript-developer-should-know
+
+* https://www.salesforce.com/nl/blog/2019/10/wat-is-een-api.html
+
+* https://www.mylermedia.nl/nieuws/verschillen-native-web-based-hybride-apps/
+
+* https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Third_party_APIs
+
+* https://procoders.tech/blog/how-to-integrate-third-party-api/
+
+* https://developer.mozilla.org/en-US/docs/Web/API
+
+
 Client-side component 
 * https://www.boardinfinity.com/blog/top-10-features-of-es6/#10-modules
 * https://www.avg.com/nl/signal/best-browsers-most-security-privacy

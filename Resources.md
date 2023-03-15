@@ -11,6 +11,21 @@ Competition research
 
 
 **Design and Styling**
+* (Spacejoy, 2021) url https://unsplash.com/photos/IH7wPsjwomc
+* (Casa, sd) url https://nl.pinterest.com/pin/721138959087348087/
+* (Outfitters, sd) url https://nl.pinterest.com/pin/259801472263674658/
+* (Dribble.com, sd) url https://nl.pinterest.com/pin/319403798585823917/
+* (Leibal, sd) url https://nl.pinterest.com/pin/207376757829947963/
+* (Dribble.com, Pinterest, sd) url https://nl.pinterest.com/pin/15762667434348888/
+* (lisannevandeklift.nl, sd) url https://nl.pinterest.com/pin/501940320981887518/
+* (Themes, 2016) url https://unsplash.com/photos/bp1ydkAtwFI
+* (Harvey, 202) url https://unsplash.com/photos/aK53f8eAzck
+* (Busing, 2019) url https://unsplash.com/photos/f0iHba5bSlQ
+* (Orlova, 2017) url https://unsplash.com/photos/b37mDyPzdJM
+* (Leung, 2017) url https://unsplash.com/photos/FRrIZnkS13g
+* (Henderson, 2018) url https://unsplash.com/photos/AX-hGV70sd0
+
+* (Freepik, sd) url https://www.freepik.com/free-vector/furniture-logo-concept_9472448.htm#page=2&query=logo%20interior%20furniture&position=47&from_view=search&track=ais
 
 
 Version controle 

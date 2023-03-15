@@ -58,6 +58,6 @@ Competition research
 * (contributors, Developer mozilla, 2023) url https://developer.mozilla.org/en-US/docs/Web/API
 
 
-Client-side component 
+**Client-side component**
 * (infinity, 2021) url https://www.boardinfinity.com/blog/top-10-features-of-es6/#10-modules
 * (Belcic, 2021) url https://www.avg.com/nl/signal/best-browsers-most-security-privacy

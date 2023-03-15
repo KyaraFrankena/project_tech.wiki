@@ -2,9 +2,9 @@
 ----
 
 Competition research 
-* Westwing
-* Zara Home
-* Riviera Maison
+* Westwing applicatie, url naar website: https://www.westwing.nl
+* Zara Home applicatie, url naar website: https://www.zarahome.com/nl/
+* Riviera Maison applicatie, url naar website: https://rivieramaison.com/nl/
 
 **Target Audience**
 * (ADFORMATIE, 2017) url: https://www.adformatie.nl/interne-communicatie/ook-millennial-man-bemoeit-zich-met-interieur

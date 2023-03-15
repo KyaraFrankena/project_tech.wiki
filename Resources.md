@@ -28,16 +28,16 @@ Competition research
 * (Freepik, sd) url https://www.freepik.com/free-vector/furniture-logo-concept_9472448.htm#page=2&query=logo%20interior%20furniture&position=47&from_view=search&track=ais
 
 
-**Version controle **
+**Version controle**
 * (Bitbucket, sd) url https://www.atlassian.com/git/tutorials/what-is-version-control
 
-**Linters and Standards **
+**Linters and Standards**
 * (Dhiman, 2021) url https://blog.cloudanalogy.com/how-to-improve-your-javascript-code-quality-with-eslint/
 
-**Database **
+**Database**
 * (Nljug, sd) url https://nljug.org/java-magazine/mongodb-de-database-van-de-toekomst-de-evolutie-van-databases/
 
-**Template engine **
+**Template engine**
 * (Handlebarsjs, sd) url https://handlebarsjs.com/guide/#nested-input-objects
 * (Petrik, 2021) url https://javascript.plainenglish.io/handlebars-eta-ejs-1623a6140e56
 * (Slant, sd) url https://www.slant.co/versus/181/184/~handlebars-js_vs_ejs

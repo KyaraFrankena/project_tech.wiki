@@ -61,3 +61,12 @@ Competition research
 **Client-side component**
 * (infinity, 2021) url https://www.boardinfinity.com/blog/top-10-features-of-es6/#10-modules
 * (Belcic, 2021) url https://www.avg.com/nl/signal/best-browsers-most-security-privacy
+
+
+**Afbeeldingen in mijn applicatie**
+* (Pham, 2020) url https://unsplash.com/photos/OtXADkUh3-I
+* (SpaceJoy, 2021) url https://unsplash.com/photos/IH7wPsjwomc
+* (Interiors, 2021) url https://unsplash.com/photos/YABErdnJPGc
+* (Loesinterieurdesign, sd) url https://nl.pinterest.com/pin/359443614022017244/
+* (Cortés, 2018) url https://unsplash.com/photos/_veirRXwPOQ
+* (weather, 2019) url https://unsplash.com/photos/Uxqlfigh6oE

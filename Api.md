@@ -44,20 +44,7 @@ De **7 meest populaire Third Party API's** zijn:
 
 ---
 
-Binnen mijn eigen concept en daarbij horende feature zal ik ook gebruik gaan maken van API's. 
-<br>Ik heb gekozen om een api te doen met quotes over 'home'.
+Binnen mijn eigen concept en daarbij horende feature zal ik ook gebruik gaan maken van een API. Ik heb gekozen om een quote API toe te voegen op mijn startpagina (index.hbs), die bij het herladen van mijn applicatie een nieuwe quote over 'home' zal inladen. 
 
 
-
->  👩🏼‍💻 https://www.telerik.com/blogs/angular-basics-10-helpful-native-web-apis-every-new-javascript-developer-should-know
-
-> https://www.salesforce.com/nl/blog/2019/10/wat-is-een-api.html
-
-> https://www.mylermedia.nl/nieuws/verschillen-native-web-based-hybride-apps/
-
-> https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Third_party_APIs
-
-> https://procoders.tech/blog/how-to-integrate-third-party-api/
-
-> https://developer.mozilla.org/en-US/docs/Web/API
 

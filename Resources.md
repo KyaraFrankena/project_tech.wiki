@@ -6,13 +6,12 @@ Competition research
 * Zara Home
 * Riviera Maison
 
-Target Audience 
-* https://www.adformatie.nl/interne-communicatie/ook-millennial-man-bemoeit-zich-met-interieur
+**Target Audience**
+* (ADFORMATIE, 2017) url: https://www.adformatie.nl/interne-communicatie/ook-millennial-man-bemoeit-zich-met-interieur
 
-Design and Styling (afbeeldingen moodboard and styling)
-* Pinterest
-* Unsplash
-* Freepik
+
+**Design and Styling**
+
 
 Version controle 
 * https://www.atlassian.com/git/tutorials/what-is-version-control
